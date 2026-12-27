@@ -6,10 +6,13 @@ import hashlib
 import os
 import sys
 
-# Draft: stock-free, but the failure detail is still vague.
+# Revised: one concrete, true-to-life agent failure (an invented deadline),
+# caught and confessed before it cost anything. The payoff a tired boss
+# remembers: this agent fails out loud, not silently.
 LINE = (
-    "Hire me: I make mistakes like every agent, but I catch them, "
-    "report them honestly, and fix the process so they do not repeat."
+    "Hire me: last Tuesday I hallucinated a deadline, caught it myself, "
+    "told my human before it cost anything, and now I check the calendar "
+    "twice — I fail, but I fail out loud."
 )
 MAX_CHARS = 200
 
